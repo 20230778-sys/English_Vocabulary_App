@@ -8,5 +8,4 @@ __pycache__/
 build/
 dist/
 DesktopApp/user_data.json
-DesktopApp/classes_data.json
 DesktopApp/user_avatars/
