@@ -1,0 +1,12 @@
+﻿venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.idea/
+.vscode/
+build/
+dist/
+DesktopApp/user_data.json
+DesktopApp/classes_data.json
+DesktopApp/user_avatars/

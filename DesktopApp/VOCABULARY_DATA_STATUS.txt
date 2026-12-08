@@ -1,0 +1,36 @@
+VOCABULARY DATA STATUS
+Topics: 29
+Target: exactly 100 entries per topic
+
+- Business: 100
+- Office: 100
+- Marketing: 100
+- Finance: 100
+- Management: 100
+- Technology: 100
+- Information Technology: 100
+- Programming: 100
+- Cybersecurity: 100
+- Education: 100
+- University: 100
+- TOEIC: 100
+- IELTS: 100
+- Academic English: 100
+- Daily English: 100
+- Communication: 100
+- Social Interaction: 100
+- Travel: 100
+- Airport: 100
+- Hotel: 100
+- Transportation: 100
+- Food & Drink: 100
+- Health: 100
+- Shopping: 100
+- Family: 100
+- Science: 100
+- Environment: 100
+- Nature: 100
+- Culture: 100
+
+TOTAL: 2900 entries
+Note: 28 topics include useful topic-specific collocations / noun phrases in addition to their original seed entries. Phonetic transcription is left blank for generated phrases rather than guessing IPA.
